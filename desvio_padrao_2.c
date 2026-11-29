@@ -16,5 +16,26 @@ int main() {
 
     double dados[n];
 
+    printf("Digite os %d valores:\n", n);
+    for (i = 0; i < n; i++) {
+        printf("Valor %d: ", i + 1);
+        scanf("%lf", &dados[i]);
+        soma += dados[i];
+    }
+
+    media = soma / n;
+
+    for (i = 0; i < n; i++) {
+        soma_diferencas += pow(dados[i] - media, 2);
+    }
+
+    desvio_populacional = sqrt(soma_diferencas / n);
+    desvio_amostral = sqrt(soma_diferencas / (n - 1));
+
+    printf("\n--- Resultados ---\n");
+    printf("Media: %.4lf\n", media);
+    printf("Desvio Padrao Populacional: %.4lf\n", desvio_populacional);
+    printf("Desvio Padrao Amostral:     %.4lf\n", desvio_amostral);
+
     return 0;
 }
