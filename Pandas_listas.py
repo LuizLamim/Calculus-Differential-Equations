@@ -1,12 +1,13 @@
 import pandas as pd
 
+
 def organizar_excel(
     arquivo_entrada: str,
     arquivo_saida: str,
     coluna_ordenacao: str,
     crescente: bool = True,
 ) -> None:
-    try:
+  try:
     # 1. Lê o arquivo Excel
     df = pd.read_excel(arquivo_entrada)
 
@@ -25,7 +26,7 @@ def organizar_excel(
     if coluna_ordenacao in df.columns:
       df = df.sort_values(by=coluna_ordenacao, ascending=crescente)
     else:
-       print(
+      print(
           f"Aviso: A coluna '{coluna_ordenacao}' não existe. A ordem original"
           " foi mantida."
       )
@@ -39,3 +40,13 @@ def organizar_excel(
     print(f"Erro: O arquivo '{arquivo_entrada}' não foi encontrado.")
   except Exception as e:
     print(f"Ocorreu um erro inesperado: {e}")
+
+
+# --- Exemplo de uso ---
+if __name__ == "__main__":
+  organizar_excel(
+      arquivo_entrada="dados_baguncados.xlsx",
+      arquivo_saida="dados_organizados.xlsx",
+      coluna_ordenacao="Nome",  # Altere para o nome exato da coluna desejada
+      crescente=True,  # True para A-Z / 0-9 | False para Z-A / 9-0
+  )
