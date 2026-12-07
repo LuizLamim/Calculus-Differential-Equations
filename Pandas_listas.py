@@ -30,3 +30,12 @@ def organizar_excel(
           " foi mantida."
       )
       print(f"Colunas disponíveis: {list(df.columns)}")
+
+    # 6. Salva o resultado em um novo arquivo Excel (sem o índice numérico do pandas)
+    df.to_excel(arquivo_saida, index=False)
+    print(f"Planilha organizada salva com sucesso em: {arquivo_saida}")
+
+  except FileNotFoundError:
+    print(f"Erro: O arquivo '{arquivo_entrada}' não foi encontrado.")
+  except Exception as e:
+    print(f"Ocorreu um erro inesperado: {e}")
