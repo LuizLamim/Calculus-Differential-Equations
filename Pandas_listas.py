@@ -6,3 +6,22 @@ def organizar_excel(
     coluna_ordenacao: str,
     crescente: bool = True,
 ) -> None:
+    try:
+    # 1. Lê o arquivo Excel
+    df = pd.read_excel(arquivo_entrada)
+
+    # 2. Remove linhas onde todas as células estão vazias
+    df = df.dropna(how="all")
+
+    # 3. Remove espaços extras no início e fim dos textos
+    df = df.apply(
+        lambda col: col.str.strip() if col.dtype == "object" else col
+    )
+
+    # 4. Remove linhas exatamente duplicadas
+    df = df.drop_duplicates()
+
+    # 5. Ordena pela coluna escolhida
+    if coluna_ordenacao in df.columns:
+      df = df.sort_values(by=coluna_ordenacao, ascending=crescente)
+    else:
