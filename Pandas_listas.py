@@ -25,3 +25,8 @@ def organizar_excel(
     if coluna_ordenacao in df.columns:
       df = df.sort_values(by=coluna_ordenacao, ascending=crescente)
     else:
+       print(
+          f"Aviso: A coluna '{coluna_ordenacao}' não existe. A ordem original"
+          " foi mantida."
+      )
+      print(f"Colunas disponíveis: {list(df.columns)}")
