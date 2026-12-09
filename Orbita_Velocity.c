@@ -8,4 +8,6 @@
 #define MASSA_TERRA 5.972e24    // em kg
 #define RAIO_TERRA 6371000.0    // em metros (6.371 km)
 
-double calcular_velocidade_orbital(double massa, double raio_total)
+double calcular_velocidade_orbital(double massa, double raio_total) {
+    return sqrt((G * massa) / raio_total);
+}
