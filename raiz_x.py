@@ -20,3 +20,6 @@ plt.axhline(0, color='black', linewidth=0.8) # Eixo X
 plt.axvline(0, color='black', linewidth=0.8) # Eixo Y
 plt.grid(True, linestyle='--', alpha=0.6)  # Grade de fundo
 plt.legend(fontsize=12)
+
+# Exibe o gráfico na tela
+plt.show()
