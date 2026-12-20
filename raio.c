@@ -3,4 +3,7 @@
 
 #define PI 3.141592653589793
 
-int main(){}
+int main(){
+    int opcao;
+    double valor, raio;
+}
