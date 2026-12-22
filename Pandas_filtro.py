@@ -9,3 +9,7 @@ dados = {
 }
 
 df = pd.DataFrame(dados)
+
+print("=== TABELA ORIGINAL ===")
+print(df)
+print("\n" + "="*50 + "\n")
