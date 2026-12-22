@@ -61,4 +61,8 @@ print("=== 6. CONTÉM 'GAMER' OU 'BOOK' NO NOME ===")
 print(filtro_texto)
 print("\n")
 
-
+# 7. Usando o método .query() (Sintaxe mais limpa e parecida com SQL)
+# Produtos com avaliação >= 4.5 e estoque >= 10
+filtro_query = df.query('Avaliacao >= 4.5 and Estoque >= 10')
+print("=== 7. USANDO QUERY (AVALIAÇÃO >= 4.5 E ESTOQUE >= 10) ===")
+print(filtro_query)
