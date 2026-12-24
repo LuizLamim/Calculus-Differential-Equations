@@ -1,7 +1,6 @@
 def calcular_lucro_liquido():
-
     print("=== Calculadora de Lucro Líquido de Produto ===\n")
-
+    
     try:
         # Entrada de dados
         nome_produto = input("Nome do produto: ")
@@ -41,4 +40,5 @@ def calcular_lucro_liquido():
     except ValueError:
         print("\nErro: Por favor, digite apenas números válidos (use ponto para decimais, ex: 49.90).")
 
-        except
+if __name__ == "__main__":
+    calcular_lucro_liquido()
