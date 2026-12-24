@@ -1,0 +1,1 @@
+def calcular_lucro_liquido():
