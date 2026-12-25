@@ -1,13 +1,14 @@
 import math
 
+
 def calcular_tangente():
-    print("=== Calculadora de Tangente ===")
-    print("1 - Angulo em Graus")
-    print("2 - Angulo em Radianos")
+  print("=== Calculadora de Tangente ===")
+  print("1 - Angulo em Graus")
+  print("2 - Angulo em Radianos")
 
-    opcao = input("Escolha a unidade (1 ou 2): ").strip()
+  opcao = input("Escolha a unidade (1 ou 2): ").strip()
 
-    if opcao not in ("1", "2"):
+  if opcao not in ("1", "2"):
     print("Opcao invalida. Execute o programa novamente e digite 1 ou 2.")
     return
 
@@ -36,4 +37,7 @@ def calcular_tangente():
   else:
     resultado = math.tan(radianos)
     print(f"\ntan({unidade}) = {resultado:.6f}")
-    
+
+
+if __name__ == "__main__":
+  calcular_tangente()
