@@ -2,3 +2,5 @@
 #include <iomanip> // Para formatar as casas decimais
 
 using namespace std;
+
+int main(){}
