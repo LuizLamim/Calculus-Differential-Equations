@@ -3,4 +3,9 @@
 
 using namespace std;
 
-int main(){}
+int main(){
+    double custoUnitario, precoVenda, receitaTotal, custoTotal, lucro, margem;
+    int quantidade;
+
+    return 0;
+}
