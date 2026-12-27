@@ -2,5 +2,6 @@
 #include <stdlib.h>
 
 int main(){
-    
+    int opcao;
+    double v, i, r, p;
 }
