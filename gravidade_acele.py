@@ -3,6 +3,7 @@ import math
 # Constante gravitacional universal (m³ kg⁻¹ s⁻²)
 G = 6.67430e-11
 
+
 def gravidade_por_astro(massa_kg: float, raio_m: float, altitude_m: float = 0.0) -> float:
     """Calcula a aceleração da gravidade usando g = G * M / (R + h)^2."""
     distancia_total = raio_m + altitude_m
@@ -48,3 +49,7 @@ def main():
 
     except ValueError as e:
         print(f"\nErro nos dados informados: {e}")
+
+
+if __name__ == "__main__":
+    main()
