@@ -24,3 +24,27 @@ def main():
     print("2 - Por um pêndulo simples (Experimento)")
 
     opcao = input("Escolha uma opção (1 ou 2): ").strip()
+
+    try:
+        if opcao == "1":
+            print("\n(Dica para a Terra: massa = 5.972e24, raio = 6371000)")
+            massa = float(input("Digite a massa do astro em kg (ex: 5.972e24): "))
+            raio = float(input("Digite o raio do astro em metros (ex: 6371000): "))
+            altitude_str = input("Digite a altitude acima da superfície em metros (Enter para 0): ").strip()
+            altitude = float(altitude_str) if altitude_str else 0.0
+
+            g = gravidade_por_astro(massa, raio, altitude)
+            print(f"\nAceleração da gravidade calculada: {g:.4f} m/s²")
+
+        elif opcao == "2":
+            comprimento = float(input("\nDigite o comprimento do fio em metros: "))
+            periodo = float(input("Digite o período de oscilação (tempo de 1 ida e volta) em segundos: "))
+
+            g = gravidade_por_pendulo(comprimento, periodo)
+            print(f"\nAceleração da gravidade estimada: {g:.4f} m/s²")
+
+        else:
+            print("\nOpção inválida. Execute o programa novamente e escolha 1 ou 2.")
+
+    except ValueError as e:
+        print(f"\nErro nos dados informados: {e}")
